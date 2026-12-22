@@ -16,4 +16,4 @@ Vị trí một số chùa chỉ gần đúng hoặc chỉ biết tới xã, và
 
 ## Phần mềm và phông chữ
 
-three.js (MIT). Be Vietnam Pro, Alfa Slab One, Moul, Noto Sans Khmer (SIL Open Font License 1.1).
+three.js (MIT). Be Vietnam Pro, Moul, Noto Sans Khmer (SIL Open Font License 1.1).
