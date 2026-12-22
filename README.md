@@ -1,6 +1,6 @@
 # Đua Ghe Ngo – Sông Maspéro
 
-Game đua ghe ngo 3D của người Khmer trên sông Maspéro, Sóc Trăng. Người chơi giữ nhịp cho hơn 50 tay bơi: hạ dầm, kéo trọn dầm, thúc hay hãm nhịp, nhún cần câu và gọi cả ghe đứng dậy nước rút. Sức bền, lực nhún, khí thế và lối đua của từng đội do game đặt. Có phần đi bộ tham quan khuôn viên 3D của 59 ngôi chùa và dạo khu nội ô Sóc Trăng bằng chân, xe máy hoặc nhìn từ trên cao. Chơi ngay trên trình duyệt có WebGL 2, không cần cài đặt hay đăng nhập.
+Game đua ghe ngo 3D của người Khmer trên sông Maspéro, Sóc Trăng. Người chơi giữ nhịp cho hơn 50 tay bơi: hạ dầm, kéo trọn dầm, thúc hay hãm nhịp, nhún cần câu và gọi cả ghe đứng dậy nước rút. Sức bền, lực nhún, khí thế và lối đua của từng đội do game đặt. Có phần đi bộ tham quan khuôn viên 3D của 59 ngôi chùa và dạo khu nội ô Sóc Trăng bằng chân, xe máy hoặc nhìn từ trên cao. Phần "Đua với bạn" cho 2 đến 4 người đua cùng nhau qua mạng: một người tạo phòng rồi gửi link; các máy nối thẳng với nhau, hoặc qua trạm chuyển tin công cộng khi không nối thẳng được. Chơi ngay trên trình duyệt có WebGL 2, không cần cài đặt hay đăng nhập.
 
 Kho này chỉ chứa bản game đã đóng gói.
 
